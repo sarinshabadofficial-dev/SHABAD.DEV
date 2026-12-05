@@ -45,6 +45,8 @@ An ambitious Windows personal assistant inspired by advanced AI assistants like 
 - Desktop integration
 - OpenRouter API integration
 - AI model experimentation
+- There will be soon more projects and version of NOVA OS i wanted it like linux
+
 
 **Technologies:**
 `Python` `PyTorch` `Transformers` `OpenRouter` `Ollama` `Qwen`
@@ -63,6 +65,8 @@ An experimental operating-system development project.
 - Build systems
 - Virtual machine testing
 - QEMU emulation
+-Is anyone able to help me fix an issue I'm stuck on, or create a new version if necessary?
+-There will be soon more projects and version of NOVA OS i wanted it like linux
 
 **Technologies:**
 `Rust` `Cargo` `QEMU`
@@ -81,6 +85,8 @@ A software and digital-product platform focused on professional presentation and
 - Database integration
 - Deployment and hosting
 - Professional branding
+- There will be soon more projects and version of NOVA OS i wanted it like linux
+
 
 **Technologies:**
 `Python` `Flask` `SQLAlchemy` `HTML` `CSS` `Render`
@@ -102,6 +108,7 @@ A desktop coding environment inspired by modern development tools.
 - Error detection
 - AI-assisted code editing
 - Autonomous development workflows
+- There will be soon more projects and version of NOVA OS i wanted it like linux
 
 **Technologies:**
 `Python` `PySide6` `JavaScript` `Electron` `Vite`
@@ -126,6 +133,8 @@ A business-management application designed around productivity and administratio
 - Calendar and HR
 - Security Center
 - Administrative permissions
+- There will be soon more projects and version of NOVA OS i wanted it like linux
+
 
 **Technologies:**
 `FastAPI` `PostgreSQL` `React` `Capacitor` `Python`
@@ -143,6 +152,8 @@ A premium product-selling website concept.
 - Responsive layouts
 - Contact-based purchasing
 - Modern product cards
+- There will be soon more projects and version of NOVA OS i wanted it like linux
+
 
 **Technologies:**
 `React` `Vite` `Three.js` `Supabase`
@@ -166,6 +177,8 @@ A gym website project focused on customer experience and administrative manageme
 - WhatsApp inquiries
 - Analytics
 - Membership expiry reminders
+- There will be soon more projects and version of NOVA OS i wanted it like linux
+
 
 **Technologies:**
 `JavaScript` `HTML` `CSS` `Backend Development` `Database Systems`
@@ -182,6 +195,8 @@ An experimental compact display project.
 - PC-driven rendering
 - Hologram-inspired interface
 - HDMI display technology
+- There will be soon more projects and version of NOVA OS i wanted it like linux
+
 
 ---
 
